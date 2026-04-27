@@ -1,0 +1,24 @@
+# EquiVista Streamlit server defaults
+# secrets.toml lives next to this file but is gitignored.
+
+[server]
+headless = false
+port = 8501
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = true
+
+[theme]
+# We override Streamlit's theme via injected CSS, but these provide a safe
+# fallback in case JavaScript hasn't yet evaluated our stylesheet.
+base = "light"
+primaryColor = "#0A3D91"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#2D3748"
+font = "sans serif"
